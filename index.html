@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nuevo Proyecto</title>
+  <meta name="description" content="Proyecto base con HTML, CSS simple y JS." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <a class="logo" href="#">MiMarca</a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <ul id="nav-menu" class="nav__menu">
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#features">Características</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <h1>Base lista para trabajar</h1>
+      <p>HTML semántico, CSS sencillo y un poco de JS para interacción.</p>
+      <a class="btn" href="#features">Ver más</a>
+    </section>
+
+    <section id="features" class="container grid-3">
+      <article class="card">
+        <h2>Simple</h2>
+        <p>Estructura mínima y limpia, ideal para empezar.</p>
+      </article>
+      <article class="card">
+        <h2>Responsivo</h2>
+        <p>Mobile first con unas pocas reglas CSS.</p>
+      </article>
+      <article class="card">
+        <h2>Escalable</h2>
+        <p>Puedes crecer sin romper la base.</p>
+      </article>
+    </section>
+
+    <section id="contacto" class="container">
+      <h2>Contacto</h2>
+      <form class="form">
+        <label>Nombre
+          <input type="text" name="nombre" placeholder="Tu nombre" required />
+        </label>
+        <label>Email
+          <input type="email" name="email" placeholder="tu@email.com" required />
+        </label>
+        <label>Mensaje
+          <textarea name="mensaje" rows="4" placeholder="¿En qué te ayudo?"></textarea>
+        </label>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© <span id="year"></span> MiMarca — Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
